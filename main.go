@@ -47,7 +47,7 @@ func main() {
 	requestURL := fmt.Sprintf("%s", targetURL)
 	req, err := http.NewRequestWithContext(ctx, "GET", requestURL, nil)
 	if err != nil {
-		fmt.Printf("Request creation failed: %v", err)
+		fmt.Printf("Request creation failed: %v\n", err)
 		os.Exit(1)
 	}
 	req.Header.Set("User-Agent", "Mozilla/5.0 (X11; Linux x86_64; rv:78.0) Gecko/20100101 Firefox/78.0")
